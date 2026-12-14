@@ -1,0 +1,18 @@
+.outer{
+    padding: 10px;
+    border: 1px solid black;
+    height: 300px;
+    width: 700px;
+    margin: auto;
+}
+
+
+.inner{
+    padding: 20px;
+    border: 1px solid blue;
+    height: 150px;
+    width: 600px;
+    margin: auto;
+    background-color: yellow;
+    text-align: center;
+} 
